@@ -1,0 +1,14 @@
+name: cli_data_download
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - xarray
+  - numpy
+  - pandas
+  - geopandas
+  - regionmask
+  - scipy
+  - matplotlib
+  - netcdf4
